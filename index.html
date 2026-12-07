@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daniela Martuccelli García · Sociología, datos y desarrollo</title>
+<meta name="description" content="Socióloga y consultora cuantitativa. Evaluación de proyectos de desarrollo en América Latina, humanidades digitales e investigación.">
+<meta name="theme-color" content="#F2EFE6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23FE1A6B'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vendor/fonts.css">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#proyectos" data-en="Skip to content">Saltar al contenido</a>
+<div class="progress" id="progress"></div>
+<header class="nav">
+  <a class="brand" href="#top">Dani<b>.</b></a>
+  <nav id="menu">
+    <a href="#proyectos" data-en="Projects">Proyectos</a>
+    <a href="#humanidades" data-en="Digital humanities">Humanidades digitales</a>
+    <a href="#investigacion" data-en="Research">Investigación</a>
+    <a href="#ladob" data-en="B side">Lado B</a>
+    <a href="#contacto" data-en="Contact">Contacto</a>
+  </nav>
+  <div class="ctl">
+    <span class="lang"><button data-lang="es">ES</button><button data-lang="en">EN</button></span>
+    <button class="burger" aria-label="Menú" aria-controls="menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <p class="kicker" data-en="Lima, Peru">Lima, Perú</p>
+      <h1>Daniela<br>Martuccelli<br>García</h1>
+      <p class="lead" data-en="Sociologist (PUCP, with honours) and quantitative consultant. I evaluate development projects in Latin America.">Socióloga PUCP (con honores) y consultora cuantitativa. Evalúo proyectos de desarrollo en América Latina.</p>
+      <p class="now" data-en="<b>Now:</b> FAO Peru · Khipus Project (Universidad del Pacífico) · Research Assistant, York University"><b>Ahora:</b> FAO Perú · Proyecto Khipus (Universidad del Pacífico) · Research Assistant, York University</p>
+      <div class="cta">
+        <a class="btn pink" href="#proyectos" data-en="I need a consultant">Busco consultora</a>
+        <a class="btn" href="#investigacion" data-en="I need a researcher">Busco investigadora</a>
+        <a class="btn" href="#ladob" data-en="Just browsing">Vengo a curiosear</a>
+      </div>
+    </div>
+    <figure class="ph hero-ph">
+      <img src="img/hoy-campo.jpg" alt="Daniela tomando notas durante un trabajo de campo">
+      <figcaption data-en="Fieldwork">En campo</figcaption>
+    </figure>
+  </div>
+  <div class="wrap nums" id="nums"></div>
+  <div class="marquee" aria-hidden="true"><div id="marquee"></div></div>
+</section>
+
+<!-- ============ EJE 1 ============ -->
+<section id="proyectos" class="sec">
+  <div class="wrap">
+    <p class="kicker"><span class="stamp">01</span> <span data-en="Projects and consulting">Proyectos y consultoría</span></p>
+    <h2 data-en="Evaluate, manage, analyse">Evaluar, gestionar, analizar</h2>
+    <p class="sub" data-en="International organisations, consulting and social projects.">Organismos internacionales, consultoría y proyectos sociales.</p>
+
+    <div class="grid2">
+      <article class="card fade">
+        <time data-en="Oct 2026 – today">Oct 2026 – hoy</time>
+        <h3>FAO Perú · Una Vida Mejor</h3>
+        <p data-en="Support to the project portfolio of the «Better Life» area. Pick a topic.">Apoyo a la cartera de proyectos del área «Una Vida Mejor». Toca un tema.</p>
+        <div class="chips" id="fao-chips"></div>
+        <p class="reveal" id="fao-txt" aria-live="polite"></p>
+      </article>
+      <article class="card fade">
+        <time data-en="Apr 2025 – Oct 2026">Abr 2025 – Oct 2026</time>
+        <h3>CliO Consulting</h3>
+        <p data-en="Consultant analyst: 13 consultancies in 9 countries. Lead analyst in four; led the quantitative production of one more.">Consultora analista: 13 consultorías en 9 países. Analista líder en cuatro y a cargo de la producción cuantitativa de otra.</p>
+        <ul class="tags"><li>R</li><li>Stata</li><li>Python</li><li>KoboToolbox</li><li>QGIS</li><li>Power BI</li><li>Atlas.ti</li><li>SQL</li><li>Excel</li></ul>
+        <button class="datazo" aria-expanded="false" data-en="✦ Behind the scenes">✦ Tras bambalinas</button>
+        <p class="datazo-txt" hidden data-en="Surveys digitised in KoboToolbox, training of enumerators and local supervisors, results workshops with clients, and deliverables and meetings in English.">Digitalicé encuestas en KoboToolbox, capacité a encuestadores y supervisores locales, hice talleres de resultados con clientes y trabajé productos y reuniones en inglés.</p>
+      </article>
+    </div>
+
+    <h3 class="h-block" data-en="Project cycle">Ciclo de proyecto</h3>
+    <p class="sub" data-en="Tap a stage to light up where I took part.">Toca una etapa y se encienden los proyectos donde participé.</p>
+    <div class="cycle" id="cycle" role="tablist"></div>
+    <div class="cycle-out" id="cycle-out" aria-live="polite"></div>
+
+    <h3 class="h-block" data-en="13 consultancies, 18 months">13 consultorías, 18 meses</h3>
+    <p class="sub" data-en="Overlapping bars show the pace. Tap a bar, or press play. Dates from my CliO work certificate.">Las barras superpuestas muestran el ritmo. Toca una barra o dale play. Fechas según mi certificado de trabajo de CliO.</p>
+    <div class="clock fade">
+      <div class="clock-top">
+        <button class="btn pink" id="play">▶ Play</button>
+        <p class="clock-now" id="clock-now" aria-live="polite"></p>
+      </div>
+      <p class="swipe" data-en="Swipe to see up to Sep 2026 →">Desliza para ver hasta sep 2026 →</p>
+      <div class="gantt-scroll"><div class="gantt" id="gantt"></div></div>
+      <div class="key"><span><i class="k-lead"></i><span data-en="Lead analyst">Analista líder</span></span><span><i class="k-other"></i><span data-en="Other roles">Otros roles</span></span></div>
+      <p class="reveal" id="gantt-info" aria-live="polite"></p>
+    </div>
+
+    <h3 class="h-block" data-en="Geographic reach">Alcance geográfico</h3>
+    <p class="sub" data-en="Peru and Latin America. Most of the work was remote from Lima, with local field teams. Tap a country.">Perú y Latinoamérica. La mayor parte del trabajo fue remota desde Lima, con equipos de campo locales. Toca un país.</p>
+    <div class="modes" id="modes"></div>
+    <div class="map-wrap fade"><div id="mapa" aria-label="Mapa de países"></div></div>
+    <div class="key">
+      <span><i class="k-line"></i><span data-en="Remote, from Lima">Remoto, desde Lima</span></span>
+      <span><i class="k-pres"></i><span data-en="In person (confirmed)">Presencial (confirmado)</span></span>
+      <span><i class="k-ask"></i><span data-en="Field supervision: in person or remote? To confirm">Supervisión de campo: ¿presencial o remota? Por confirmar</span></span>
+    </div>
+    <p class="todo" data-en="To confirm: Ecuador is one of the 9 countries in the certificate, but none of the 13 listed projects names it.">Por confirmar: Ecuador figura entre los 9 países del certificado, pero ninguno de los 13 proyectos de la lista lo nombra.</p>
+    <div class="chips" id="countries"></div>
+    <div class="chips" id="filters"></div>
+    <div class="projects" id="projects"></div>
+
+    <h3 class="h-block" data-en="Social impact">Impacto social</h3>
+    <div class="soc-grid">
+      <details class="soc"><summary><span class="when">2022 – 2023</span><b>Tu voz para el mundo</b></summary>
+        <p data-en="I led leadership, debate and public speaking workshops with about 30 teenage and adult women, with Fe y Alegría 65, the 30 de Octubre settlement and the NGO Ubuntu. Funded by Peace First and Irradia Red.">Dirigí talleres de liderazgo, debate y oratoria con unas 30 mujeres adolescentes y adultas, con Fe y Alegría 65, el AH 30 de Octubre y la ONG Ubuntu. Financiado por Peace First e Irradia Red.</p>
+        <p class="small" data-en="What I changed my mind about: I started too theoretical; shorter, hands-on sessions work better.">Lo que aprendí: empecé demasiado teórica; funcionan mejor las sesiones cortas y prácticas.</p></details>
+      <details class="soc"><summary><span class="when">2022 – 2023</span><b data-en="Soup kitchens · PUCP Pastoral Center">Ollas comunes · Centro de Asesoría Pastoral PUCP</b></summary>
+        <p data-en="Interviews and follow-up with families in community soup kitchens, for a loan fund. Fundraising in the 2022 Christmas campaign.">Entrevistas y acompañamiento a familias de ollas comunes para un fondo de préstamo. Recaudación en la campaña navideña 2022.</p></details>
+      <details class="soc"><summary><span class="when">2021</span><b>Female Changemakers · UNITE 2030</b></summary>
+        <p data-en="Youth delegate and team lead. Three months of training for women from 8 countries, in English. Moderator and panellist at the SDG Youth Summits.">Delegada juvenil y lideresa del equipo. Tres meses de capacitación a mujeres de 8 países, en inglés. Moderadora y panelista en las Cumbres Juveniles de los ODS.</p></details>
+      <details class="soc"><summary><span class="when">2021</span><b>Diversity Dialogue</b></summary>
+        <p data-en="Directed «Is it necessary to talk about peace in 'peaceful' times?»: four virtual sessions with Enseña Perú and the Liga Peruana de Debate Escolar.">Dirigí «¿Es necesario hablar de paz en tiempos 'pacíficos'?»: cuatro sesiones virtuales con Enseña Perú y la Liga Peruana de Debate Escolar.</p></details>
+      <details class="soc"><summary><span class="when">2014</span><b>Santa Rosa de Chontay aprende</b></summary>
+        <p data-en="Art and ecology workshops and six information totems about the Qhapaq Ñan, coordinated with the local government. Funded by Disney's Friends for Change / YSA.">Talleres de arte y ecología y seis tótems informativos sobre el Qhapaq Ñan, coordinados con el gobierno local. Financiado por Amigos por el Mundo de Disney / YSA.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EJE 2 ============ -->
+<section id="humanidades" class="sec alt">
+  <div class="wrap">
+    <p class="kicker"><span class="stamp">02</span> <span data-en="Digital humanities · Khipus + 3D">Humanidades digitales · Khipus + 3D</span></p>
+    <h2 data-en="From hobby to research">De hobby a investigación</h2>
+    <p class="sub" data-en="I animated in 3D for fun. Today I use it to rebuild khipus.">Animaba en 3D por gusto. Hoy lo uso para reconstruir khipus.</p>
+
+    <ol class="path fade">
+      <li><span class="when" data-en="Hobby">Hobby</span><b data-en="3D animation in Blender">Animación 3D en Blender</b><span data-en="Low-poly figures, a mug, a walk cycle.">Figuras low poly, una taza, una caminata.</span></li>
+      <li><span class="when" data-en="Work · Jun 2025">Trabajo · jun 2025</span><b data-en="Khipus Project, Universidad del Pacífico">Proyecto Khipus, Universidad del Pacífico</b><span data-en="Quantitative consultant, digital models team.">Consultora cuantitativa del equipo de modelos digitales.</span></li>
+      <li><span class="when" data-en="Research and teaching">Investigación y docencia</span><b data-en="Course, workshop, papers">Curso, taller y textos</b><span data-en="I share the method in class and in public.">Comparto el método en aula y en público.</span></li>
+    </ol>
+
+    <article class="card fade">
+      <h3 data-en="What I do in the project">Qué hago en el proyecto</h3>
+      <ul>
+        <li data-en="Read and code archaeological information into databases.">Leo y codifico información arqueológica en bases de datos.</li>
+        <li><span data-en="Write Python scripts that generate 3D models in Blender: 26 khipus modelled.">Escribo scripts en Python que generan modelos 3D en Blender: 26 khipus modelados.</span> <mark class="todo inline" data-en="Confirm figure">Confirmar cifra</mark></li>
+        <li data-en="Taught a Blender and Python workshop at Khipus Week (15+ attendees).">Dicté un taller de Blender y Python en la Semana Khipus (más de 15 asistentes).</li>
+        <li data-en="Co-taught three sessions of the course «Research Workshop – Digital Khipus».">Co-dicté tres sesiones del curso «Taller de Investigación – Khipus Digitales».</li>
+      </ul>
+      <p class="small" data-en="The project's models and databases belong to the university, so none of them appear here.">Los modelos y bases del proyecto son de la universidad: aquí no aparece ninguno.</p>
+    </article>
+
+    <div class="slots" id="slots"></div>
+
+    <h3 class="h-block" data-en="Tie a number">Anuda un número</h3>
+    <p class="sub" data-en="My own illustrative model, made for this site. Drag to turn it, pick a cord, change its number and watch the knots.">Modelo ilustrativo propio, hecho para esta web. Arrástralo para girar, elige un cordón, cambia su número y mira cómo se anuda.</p>
+    <div class="lab">
+      <div class="stage"><canvas id="k3d" aria-label="Khipu 3D que se puede girar"></canvas></div>
+      <div class="lab-side">
+        <div class="chips" id="k-cords"></div>
+        <label class="k-num"><span data-en="Number on this cord (0–999)">Número del cordón (0–999)</span><input id="k-input" type="number" min="0" max="999" inputmode="numeric"></label>
+        <p class="reveal" id="k-read" aria-live="polite"></p>
+        <p class="small" id="k-sum"></p>
+        <button class="datazo" aria-expanded="false" data-en="✦ How to read it">✦ Cómo se lee</button>
+        <p class="datazo-txt" hidden data-en="Base 10 by position: hundreds on top, then tens, then units. Hundreds and tens use single knots; units use a long knot (one turn per unit) and a figure-eight knot for 1. A gap means zero. L. Leland Locke described this system in 1912.">Base 10 por posición: arriba las centenas, luego decenas y unidades. Centenas y decenas usan nudos simples; las unidades, un nudo largo (una vuelta por unidad) y un nudo en ocho para el 1. Un espacio vacío es cero. L. Leland Locke describió este sistema en 1912.</p>
+      </div>
+    </div>
+
+    <h3 class="h-block" data-en="Before and after">Antes y después</h3>
+    <p class="sub" data-en="Slide between the untextured mesh and the painted model. Sample piece generated with code for this site.">Desliza entre la malla sin textura y el modelo pintado. Pieza de ejemplo generada con código para esta web.</p>
+    <div class="ba fade">
+      <div class="stage ba-stage"><canvas id="ba" aria-label="Comparación de un modelo sin textura y pintado"></canvas><i class="ba-line" id="ba-line"></i><span class="ba-tag l" data-en="No texture">Sin textura</span><span class="ba-tag r" data-en="Painted">Pintado</span></div>
+      <input type="range" id="ba-range" min="0" max="100" value="50" aria-label="Posición del comparador">
+    </div>
+
+    <h3 class="h-block" data-en="Low-poly gallery">Galería low poly</h3>
+    <p class="sub" data-en="Option A: flip the card.">Opción A: gira la carta.</p>
+    <div class="flips" id="flips"></div>
+
+    <p class="sub gap-top" data-en="Option B: a turntable that holds as many projects as you add. Drag or use the arrows.">Opción B: una vitrina giratoria que admite todos los proyectos que sumes. Arrastra o usa las flechas.</p>
+    <div class="ring-box">
+      <div class="ring-view" id="ring-view"><div class="ring" id="ring"></div></div>
+      <div class="ring-ctl">
+        <button class="btn" id="ring-prev" aria-label="Anterior">←</button>
+        <p id="ring-cap" aria-live="polite"></p>
+        <button class="btn" id="ring-next" aria-label="Siguiente">→</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EJE 3 ============ -->
+<section id="investigacion" class="sec">
+  <div class="wrap">
+    <p class="kicker"><span class="stamp">03</span> <span data-en="Academic research">Investigación académica</span></p>
+    <h2 data-en="Conflict, memory and city">Conflicto, memoria y ciudad</h2>
+    <p class="sub" data-en="Thesis, publications and socio-legal and economic projects.">Tesis, publicaciones y proyectos socio-legales y económicos.</p>
+
+    <article class="card thesis fade">
+      <time data-en="Undergraduate thesis · PUCP · distinction, unanimous">Tesis de licenciatura · PUCP · sobresaliente por unanimidad</time>
+      <h3>Después de rechazar el oro: El impacto de la memoria colectiva en el tejido cívico del caso de resistencia minera de Tambogrande</h3>
+      <p class="small" data-en="35 interviews, focus groups, participant observation and visits to local and regional institutions. Won the 2025 Extraordinary Research Support Fund for Social Sciences students.">35 entrevistas, grupos focales, observación participante y visitas a instituciones locales y regionales. Ganó el Fondo Extraordinario de Apoyo a la Investigación para Estudiantes de Ciencias Sociales 2025.</p>
+
+      <h4 data-en="The question, three lengths">La pregunta en tres tamaños</h4>
+      <input type="range" id="q-range" min="0" max="2" step="1" value="0" aria-label="Extensión de la pregunta">
+      <div class="q-labels"><button data-q="0" data-en="One line">Una línea</button><button data-q="1" data-en="One paragraph">Un párrafo</button><button data-q="2">Abstract</button></div>
+      <div class="q-out" id="q-out" aria-live="polite"></div>
+    </article>
+
+    <h3 class="h-block" data-en="Thesis map">Mapa de la tesis</h3>
+    <p class="sub" data-en="Five concepts. Tap one to see how I worked it.">Cinco conceptos. Toca uno para ver cómo lo trabajé.</p>
+    <div class="split">
+      <div class="cmap" id="cmap"></div>
+      <div class="panel" id="cmap-out" aria-live="polite"></div>
+    </div>
+
+    <h3 class="h-block" data-en="Methods wheel">Rueda de métodos</h3>
+    <p class="sub" data-en="Each slice opens a case where I used it.">Cada gajo abre un caso donde lo apliqué.</p>
+    <div class="split">
+      <svg class="wheel" id="wheel" viewBox="-160 -160 320 320" role="group" aria-label="Rueda de métodos"></svg>
+      <div class="panel" id="wheel-out" aria-live="polite"></div>
+    </div>
+
+    <h3 class="h-block" data-en="Publications and papers">Publicaciones y ponencias</h3>
+    <ul class="pubs" id="pubs"></ul>
+
+    <h3 class="h-block" data-en="Socio-legal and economic projects">Proyectos socio-legales y económicos</h3>
+    <div class="grid3">
+      <article class="card hot fade"><time data-en="Nov 2026 – Apr 2027">Nov 2026 – abr 2027</time><h4>York University – PUCP</h4>
+        <p data-en="Research Assistant in «ISDS and Human Rights Risks to Mining-Affected Communities»: investment arbitration and mining regulation in Peru. Desk research and support for interviews.">Research Assistant en «ISDS and Human Rights Risks to Mining-Affected Communities»: arbitraje de inversión y regulación minera en el Perú. Investigación documental y apoyo a entrevistas.</p></article>
+      <article class="card fade"><time>2023</time><h4>Wildlife Conservation Society</h4>
+        <p data-en="Qualitative research assistant in «Community Response to Conservation Crimes» (4 countries, USAID): monitoring plans, indicators and reports in Spanish and English.">Asistente de investigación cualitativa en «Community Response to Conservation Crimes» (4 países, USAID): planes de monitoreo, indicadores y reportes en español e inglés.</p></article>
+      <article class="card fade"><time>2025 – 2026</time><h4 data-en="Economics and rights, from CliO">Economía y derechos, desde CliO</h4>
+        <p data-en="Business victimisation surveys (IDB, Pacific Alliance), baseline of a financial programme in the Dry Corridor (UNDP, FAO) and synthesis of Fairtrade's human rights and environmental consultations (CLAC).">Encuestas de victimización a empresas (BID, Alianza del Pacífico), línea de base de un programa financiero en el Corredor Seco (PNUD, FAO) y sistematización de consultas de derechos humanos y ambientales de Fairtrade (CLAC).</p></article>
+    </div>
+
+    <h3 class="h-block" data-en="Training">Formación</h3>
+    <div class="grid2">
+      <article class="card fade"><time>2020 – 2025</time><h4 data-en="BA in Sociology · PUCP">Licenciatura en Sociología · PUCP</h4>
+        <p data-en="First in the programme (Excellence Award), GPA 18.2/20, top 2&nbsp;% of the faculty. Degree awarded in 2026, with honours.">Primer puesto de la carrera (Premio de la Excelencia), promedio 18.2, 2&nbsp;% superior de la facultad. Título en 2026, con honores.</p></article>
+      <article class="card fade"><time>2023 – 2026</time><h4 data-en="Data Science for Social Sciences · PUCP – QLAB">Ciencia de Datos para Ciencias Sociales · PUCP – QLAB</h4>
+        <p data-en="240-hour diploma: Python, R, applied econometrics, machine learning, big data, NLP and SQL. Three QLAB scholarships.">Diplomatura de 240 horas: Python, R, econometría aplicada, machine learning, big data, PLN y SQL. Tres becas QLAB.</p></article>
+      <article class="card fade"><time>2024</time><h4 data-en="EU – Pacific Alliance · Icesi, PUCP and EU">UE – Alianza del Pacífico · Icesi, PUCP y UE</h4>
+        <p data-en="Diploma on regional integration, with a scholarship from the EU, Icesi and PUCP.">Diplomado en integración regional, con beca de la Unión Europea, Icesi y PUCP.</p></article>
+      <article class="card fade"><time>2023</time><h4 data-en="Exchange · University College London">Intercambio · University College London</h4>
+        <p>Machine Reasoning and Expert Systems; Logic, Computation and Language Theory; Urban Sociology.</p></article>
+    </div>
+    <p class="small" data-en="Research groups at PUCP: State and Society; Urbanism, Governance and Social Housing. Spanish C2 · English C1 · French B1.">Grupos de investigación en la PUCP: Estado y Sociedad; Urbanismo, Gobernanza y Vivienda Social. Español C2 · inglés C1 · francés B1.</p>
+  </div>
+</section>
+
+<!-- ============ LADO B ============ -->
+<section id="ladob" class="sec dark">
+  <div class="wrap">
+    <p class="kicker"><span class="stamp">B</span> Bonus track</p>
+    <h2 data-en="B side: debate, singing and life">Lado B: debate, canto y vida</h2>
+
+    <div class="mic">
+      <figure class="ph"><img src="img/hoy-standup.jpg" alt="Daniela en el escenario con un micrófono"><figcaption>Stand-up</figcaption></figure>
+      <div>
+        <div class="mic-top"><button class="btn pink" id="mic-next"></button><span class="mic-count" id="mic-count"></span></div>
+        <div class="meter" aria-hidden="true"><i id="meter"></i></div>
+        <ol class="facts" id="facts" aria-live="polite"></ol>
+      </div>
+    </div>
+
+    <div class="album" id="album"></div>
+  </div>
+</section>
+
+<section id="contacto" class="sec pinkbg">
+  <div class="wrap">
+    <h2 data-en="Let's talk">Hablemos</h2>
+    <div class="cta">
+      <a class="btn black" href="mailto:danimartuccelli@gmail.com">danimartuccelli@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/daniela-martuccelli-garc%C3%ADa-b24080227/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="files/CV-Daniela-Martuccelli-ES.pdf" download data-en="CV (Spanish)">CV en español</a>
+      <a class="btn" href="files/CV-Daniela-Martuccelli-EN.pdf" download data-en="CV (English)">CV en inglés</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>© 2026 Daniela Martuccelli García · Lima, Perú</footer>
+
+<dialog id="zoom"><img alt=""><p></p><button class="btn" data-en="Close">Cerrar</button></dialog>
+
+<script src="vendor/three.min.js"></script>
+<script src="vendor/leaflet.js"></script>
+<script src="vendor/geo.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="tres.js"></script>
+</body>
+</html>
